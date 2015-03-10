@@ -17,3 +17,7 @@ Bridging Python and OpenML would be very useful for all Python programmers inter
 * Connect OpenML closely to SciKitLearn, so that new powerful functions can be offered to do large-scale machine learning experiments. For instance, SciKitLearn algorithms could automatically be run of 1000s of OpenML datasets and the results could be immediately uploaded and organized online, where they can be compared to the state of the art, including algorithms from other platforms such as R, WEKA, MOA,... An integration with mlr (the most extensive R package for machine learning) already exists and a video can be watched here:
 https://www.youtube.com/watch?v=rzjkT1uLNi4
 
+Possible mentors:
+* Mattias Feurer
+* Joaquin Vanschoren
+* ...
