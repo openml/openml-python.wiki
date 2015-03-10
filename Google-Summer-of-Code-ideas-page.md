@@ -10,9 +10,9 @@ and build on the work of others (e.g. for meta-analysis)
 
 You can watch a talk on OpenML here: https://www.youtube.com/watch?v=J84Eg-0RlCk
 
-OpenML is also completely open source, has an extensive REST API, and can readily interface with machine learning libraries in Java and R, but Python support is still missing today.
+OpenML is also completely open source, has an extensive REST API, and can readily interface with machine learning libraries in Java and R, but Python support is still largely missing today.
 
-There do exist dataset repositories, such as mldata, that also offer machine learning datasets, but OpenML is meant as a full collaboration platform where scientists can share results and build better machine learning systems collaboratively, also sharing (Python) code and experiment results.
+There do exist machine learning dataset repositories for which Python connections exist, such as mldata, but OpenML is meant as a full collaboration platform where scientists can also share code and empirical results, and build better machine learning systems collaboratively.
 
 ## GSOC ideas
 Bridging Python and OpenML would be very useful for all Python programmers interested in machine learning. Here are some ideas to reach this goal and that can be executed in the context of the Google Summer of Code (GSOC):
