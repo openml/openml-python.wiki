@@ -8,7 +8,7 @@ OpenML.org is a service that allows people to:
 * share and download the results of experiments, so you can immediately compare your models to the state of the art
 and build on the work of others (e.g. for meta-analysis)
 
-OpenML is also completely open source and can readily interface with machine learning libraries in Java and R, but Python support is still missing today.
+OpenML is also completely open source, has an extensive REST API, and can readily interface with machine learning libraries in Java and R, but Python support is still missing today.
 
 There do exist dataset repositories, such as mldata, that also offer machine learning datasets, but OpenML is meant as a full collaboration platform where scientists can share results and build better machine learning systems collaboratively, also sharing (Python) code and experiment results.
 
