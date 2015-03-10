@@ -23,6 +23,6 @@ https://www.youtube.com/watch?v=rzjkT1uLNi4
 
 ## Mentoring
 Possible mentors:
-* Mattias Feurer
+* Matthias Feurer
 * Joaquin Vanschoren
 * ...
