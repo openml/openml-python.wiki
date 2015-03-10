@@ -1,3 +1,4 @@
+## Python and OpenML
 Python is one of the leading languages to develop machine learning systems, and contains many mature modules such as SciKitLearn. What is still missing is the possibility for these systems to share their datasets, workflows and experiments in a structured way so that others can build on them. 
 
 OpenML.org is a service that allows people to:
@@ -11,12 +12,14 @@ OpenML is also completely open source and can readily interface with machine lea
 
 There do exist dataset repositories, such as mldata, that also offer machine learning datasets, but OpenML is meant as a full collaboration platform where scientists can share results and build better machine learning systems collaboratively, also sharing (Python) code and experiment results.
 
+## GSOC ideas
 Bridging Python and OpenML would be very useful for all Python programmers interested in machine learning. Here are some ideas to reach this goal and that can be executed in the context of the Google Summer of Code (GSOC):
 * Build a module that interfaces Python programs with the OpenML web API. This will allow scientists to download and share machine learning datasets, tasks, programs and experiments. A prototype implementation exists, but GSOC participants can take this much further and develop a powerful interface between the OpenML and Python communities.
 * A popular way to share machine learning studies are IPython Notebooks. It would be great if these can be incorporated into OpenML so that machine learning people can import data sets directly from OpenML into notebooks and thus quickly do many machine learning studies. This would be a major step forward for massive scale reproducible machine learning research.
 * Connect OpenML closely to SciKitLearn, so that new powerful functions can be offered to do large-scale machine learning experiments. For instance, SciKitLearn algorithms could automatically be run of 1000s of OpenML datasets and the results could be immediately uploaded and organized online, where they can be compared to the state of the art, including algorithms from other platforms such as R, WEKA, MOA,... An integration with mlr (the most extensive R package for machine learning) already exists and a video can be watched here:
 https://www.youtube.com/watch?v=rzjkT1uLNi4
 
+## Mentoring
 Possible mentors:
 * Mattias Feurer
 * Joaquin Vanschoren
