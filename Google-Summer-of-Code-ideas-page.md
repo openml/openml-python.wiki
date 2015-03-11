@@ -28,6 +28,7 @@ https://www.youtube.com/watch?v=rzjkT1uLNi4
 
 ## Mentoring
 Possible mentors:
-* Matthias Feurer
-* Joaquin Vanschoren
+* Matthias Feurer, Freiburg University
+* Andreas Mueller, NYU Center for Data Science
+* Joaquin Vanschoren, TU Eindhoven
 * ...
