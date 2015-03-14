@@ -17,7 +17,7 @@ Our goals are to revolutionize the way we do data science research:
 * Make data-driven science reproducible: all experiments are auto-annotated with all details so that others (and you) can easily reproduce and build on it. 
 * Make interdisciplinary research easier: dataset and code are better annotated and easy to access. This will allow researchers in drug discovery, bio-informatics (e.g. genetic epidemiology, cancer research), biology and many more sciences to share data in a way that data scientists can understand easily. Vice versa, data scientists auto-share their methods and results in a way that is easy for domain scientists to understand, so that they can see which methods work well on their data.
 
-You can watch a talk on OpenML here: https://www.youtube.com/watch?v=J84Eg-0RlCk
+You can watch a general talk on OpenML here: https://www.youtube.com/watch?v=J84Eg-0RlCk
 
 ### Who is using OpenML
 OpenML is very young and we haven't started announcing it widely, but it is already used by over 300 registered machine learning researchers and visited by over 100 people every day (registration is only required to upload data). It also includes domain science researchers, including drug discovery and cancer research, who use the platform to collaborate online.
@@ -27,7 +27,10 @@ OpenML operates mostly through GitHub. Please use the issue tracker to announce 
 * OpenML on GitHub: https://github.com/openml
 * OpenML-Python interface: https://github.com/openml/python
 
-We opened a thread to discuss GSoC projects here:
+We opened a thread to announce yourself and discuss GSoC projects here:
+https://github.com/openml/python/wiki/OpenML-Python-ideas-for-Google-Summer-of-Code
+
+Also feel free to use our mailing list: openml@googlegroups.com
 
 ## Getting Started
 Setup instructions for the current Python API can be found here:
@@ -39,35 +42,11 @@ https://github.com/openml/python
 Information on the OpenML API can be found here:
 http://openml.org/guide
 
-The procedure to get started would be to try out the current Python API and suggest improvements.
+The procedure to get started would be to try out the current Python API as described in the projects below and suggest improvements.
 We use GitHub's issue tracker to report bugs and suggest features:
 https://github.com/openml/OpenML/issues
 However, please report bugs and ideas specific to the Python API here:
 https://github.com/openml/python/issues
-
-## Python and OpenML
-Python is one of the leading languages to develop machine learning systems, and contains many mature modules such as scikit-learn. What is still missing is the possibility for these systems to share their datasets, workflows and experiments in a structured way so that others can build on them. 
-
-## GSOC ideas
-Bridging Python and OpenML would be very useful for all Python programmers interested in machine learning. The projects consists of one main goal, and several smaller goals which build upon it. Here are some ideas to reach this goal and that can be executed in the context of the Google Summer of Code (GSOC):
-* Main goal: Build a module that interfaces Python programs with the OpenML web API. This will allow scientists to download and share machine learning datasets, tasks, programs and experiments. A prototype implementation exists, but GSOC participants can take this much further and develop a powerful interface between the OpenML and Python communities.
-* Building on this:
-    * A popular way to share machine learning studies are IPython Notebooks. It would be great if these can be incorporated into OpenML so that machine learning people can import data sets directly from OpenML into notebooks and thus quickly do many machine learning studies. This would be a major step forward for massive scale reproducible machine learning research.
-    * Connect OpenML closely to scikit-learn, so that new powerful functions can be offered to do large-scale machine learning experiments. For instance, scikit-learn algorithms could automatically be run on 1000s of OpenML datasets and the results could be immediately uploaded and organized online, where they can be compared to the state of the art, including algorithms from other platforms such as R, WEKA, MOA,... An integration with mlr (the most extensive R package for machine learning) already exists and a video can be watched here:
-https://www.youtube.com/watch?v=rzjkT1uLNi4
-
-## Resources
-* OpenML on GitHub: https://github.com/openml
-* OpenML website and API documentation: http://www.openml.org
-* OpenML-Python interface (with very little functionality): https://github.com/openml/python
-* OpenML-Python interface documentation: https://readthedocs.org/projects/openml/
-
-## Mentoring
-Possible mentors:
-* Matthias Feurer, Freiburg University
-* Andreas Mueller, NYU Center for Data Science
-* Joaquin Vanschoren, TU Eindhoven
-* ...
 
 ## Skills required
 
@@ -87,3 +66,27 @@ There are two possibilities:
     * authenticate.check: Prior to sending a REST call to the OpenML server, the python program should check whether the user is still authenticated. If not, it should re-authenticate the user.
     * run.get: This call should download all information about a run and store it in a python object.
 
+
+## GSOC Project ideas
+Python is one of the leading languages to develop machine learning systems, and contains many mature modules such as scikit-learn. What is still missing is the possibility for these systems to share their datasets, workflows and experiments in a structured way so that others can build on them. Bridging Python and OpenML would be very useful for all Python programmers interested in machine learning. The projects consists of one main goal, and several smaller goals which build upon it. 
+
+### A better OpenML Python API
+* Description: Improve the current module that interfaces Python programs with the OpenML web API. This will allow scientists to download and share machine learning datasets, tasks, programs and experiments. A prototype implementation exists, but GSOC participants can take this much further and develop a powerful interface between the OpenML and Python communities.
+* Skills: Python, working with REST APIs, knowledge of how OpenML works
+* Difficulty level: Intermediate
+* Related Readings/Links: You can read documentation on the current API: http://openml.readthedocs.org/en/latest/# and read current discussions on the issue tracker: https://github.com/openml/python/issues
+* Potential mentors: Matthias Feurer, Joaquin Vanschoren, Bernd Bischl
+
+### Integration in SciKit-Learn
+* Description: Connect OpenML closely to scikit-learn, so that new powerful functions can be offered to do large-scale machine learning experiments. For instance, scikit-learn algorithms could automatically be run on 1000s of OpenML datasets and the results could be immediately uploaded and organized online, where they can be compared to the state of the art, including algorithms from other platforms such as R, WEKA, MOA,... For inspiration of what is possible, here is a talk about how OpenML is integrated in mlr: https://www.youtube.com/watch?v=rzjkT1uLNi4
+* Skills: Python, working with REST APIs, knowledge of how OpenML works
+* Difficulty level: Intermediate
+* Related Readings/Links: You can read documentation on the current API: http://openml.readthedocs.org/en/latest/# and read current discussions on the issue tracker: https://github.com/openml/python/issues. SciKit-Learn documentation can be found here: http://scikit-learn.org/stable/
+* Potential mentors: Matthias Feurer, Andreas Mueller, Joaquin Vanschoren
+
+### A connection with IPython Notebooks / Jupyter
+* Description: A popular way to share machine learning studies are IPython Notebooks. It would be great if these can be incorporated into OpenML so that machine learning people can import data sets directly from OpenML into notebooks and thus quickly do many machine learning studies. This would be a major step forward for massive scale reproducible machine learning research. It may be needed to extend the Python API if additional functionality is required.
+* Skills: Python, SciKitLearn
+* Difficulty level: Intermediate
+* Related Readings/Links: You can read documentation on the current API: http://openml.readthedocs.org/en/latest/# and read current discussions on the issue tracker: https://github.com/openml/python/issues. Documentation on IPython Notebooks: http://ipython.org/notebook.html and Jupyter: http://jupyter.org/
+* Potential mentors: Matthias Feurer, Joaquin Vanschoren, Yongming Luo
