@@ -48,15 +48,14 @@ https://github.com/openml/OpenML/issues
 However, please report bugs and ideas specific to the Python API here:
 https://github.com/openml/python/issues
 
-## Skills required
+### Skills required
 
 * Practical machine learning experience in python, e.g. by using a package like scikit-learn or pylearn2
 * Python programming (2 and 3)
 * Basic git/github skills
 
-## Test
-
-There are two possibilities:
+### Test
+Here are two possibilities of showing your skills:
 
 * Extend the documentation section [working with tasks](http://openml.readthedocs.org/en/latest/#working-with-tasks). It should include a walkthrough on how to:
     * download a task together with a dataset
@@ -65,7 +64,6 @@ There are two possibilities:
 * Implement one of the following [missing API](http://openml.readthedocs.org/en/latest/progress.html) calls:
     * authenticate.check: Prior to sending a REST call to the OpenML server, the python program should check whether the user is still authenticated. If not, it should re-authenticate the user.
     * run.get: This call should download all information about a run and store it in a python object.
-
 
 ## GSOC Project ideas
 Python is one of the leading languages to develop machine learning systems, and contains many mature modules such as scikit-learn. What is still missing is the possibility for these systems to share their datasets, workflows and experiments in a structured way so that others can build on them. Bridging Python and OpenML would be very useful for all Python programmers interested in machine learning. The projects consists of one main goal, and several smaller goals which build upon it. 
