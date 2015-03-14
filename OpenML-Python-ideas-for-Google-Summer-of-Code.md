@@ -51,9 +51,10 @@ https://github.com/openml/python/issues
 
 ### Skills required
 
-* Practical machine learning experience in python, e.g. by using a package like scikit-learn or pylearn2
 * Python programming (2 and 3)
 * Basic git/github skills
+* For the scikit-learn projects: practical machine learning experience in python, e.g. by using a package like scikit-learn or pylearn2
+
 
 ### Test
 Here are two possibilities of showing your skills:
