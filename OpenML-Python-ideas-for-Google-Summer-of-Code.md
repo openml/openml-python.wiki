@@ -14,6 +14,7 @@ OpenML is also completely open source. It is language-agnostic, operating throug
 Our goals are to revolutionize the way we do data science research:
 * Change the scale of collaboration in data-driven research: from small teams to massive collaborations. OpenML allows you to effortlessly collaborate with everyone in the world, and all contributions are auto-organized online.
 * Change the speed of collaboration: from days to seconds. OpenML allows you to collaborate in real time: your research can be auto-shared online, and people all over the world can work with it the second it appears.
+* Automate many aspects of data science research: you can easily evaluate new algorithms on 1000s of datasets, run many algorithms on a new dataset, or run very large studies more easily. OpenML makes it easy to access data and code and organized all experiments online.
 * Make data-driven science reproducible: all experiments are auto-annotated with all details so that others (and you) can easily reproduce and build on it. 
 * Make interdisciplinary research easier: dataset and code are better annotated and easy to access. This will allow researchers in drug discovery, bio-informatics (e.g. genetic epidemiology, cancer research), biology and many more sciences to share data in a way that data scientists can understand easily. Vice versa, data scientists auto-share their methods and results in a way that is easy for domain scientists to understand, so that they can see which methods work well on their data.
 
