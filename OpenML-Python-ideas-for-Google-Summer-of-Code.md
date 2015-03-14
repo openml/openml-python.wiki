@@ -1,6 +1,6 @@
 ## About OpenML
 
-[OpenML.org](http://openml.org) in an open science platform for machine learning. It allows machine learning researchers to
+[OpenML.org](http://openml.org) is an open science platform for machine learning. It allows machine learning researchers to
 * share and download machine learning datasets. These datasets are auto-analyzed and annotated so you can filter through 1000s of datasets based on certain properties.
 * create tasks (such as classification, regression, clustering) on these datasets. OpenML auto-creates machine readable descriptions (given inputs, required outputs) so that software tools can automatically execute many of these tasks.
 * share and download programs that solve these tasks and generate the required output (e.g. models and predictions)
