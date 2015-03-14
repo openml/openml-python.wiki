@@ -21,7 +21,7 @@ Our goals are to revolutionize the way we do data science research:
 You can watch a general talk on OpenML here: https://www.youtube.com/watch?v=J84Eg-0RlCk
 
 ### Who is using OpenML
-OpenML is very young and we haven't started announcing it widely, but it is already used by over 300 registered machine learning researchers and visited by over 100 people every day (registration is only required to upload data). It also includes domain science researchers, including drug discovery and cancer research, who use the platform to collaborate online.
+OpenML is very young and we haven't started announcing it widely, but it is already used by over 300 registered machine learning researchers and visited by over 100 people every day (registration is only required to upload data). It also includes domain science researchers, including drug discovery and cancer research, who use the platform to collaborate online. They have already shared 1000+ datasets, 1000+ algorithms and 300,000+ experiments.
 
 ## Contacting OpenML
 OpenML operates mostly through GitHub. Please use the issue tracker to announce yourself and start a conversation.
