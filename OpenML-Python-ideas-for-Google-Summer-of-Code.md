@@ -29,7 +29,7 @@ OpenML operates mostly through GitHub. Please use the issue tracker to announce 
 * OpenML-Python interface: https://github.com/openml/python
 
 We opened a thread to announce yourself and discuss GSoC projects here:
-https://github.com/openml/python/wiki/OpenML-Python-ideas-for-Google-Summer-of-Code
+https://github.com/openml/python/issues/3
 
 Also feel free to use our mailing list: openml@googlegroups.com
 
