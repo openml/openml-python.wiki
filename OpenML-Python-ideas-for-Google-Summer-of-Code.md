@@ -75,7 +75,7 @@ Python is one of the leading languages to develop machine learning systems, and 
 * Skills: Python, working with REST APIs, knowledge of how OpenML works
 * Difficulty level: Intermediate
 * Related Readings/Links: You can read documentation on the current API: http://openml.readthedocs.org/en/latest/# and read current discussions on the issue tracker: https://github.com/openml/python/issues
-* Potential mentors: Matthias Feurer, Joaquin Vanschoren, Bernd Bischl
+* Potential mentors: Matthias Feurer, Joaquin Vanschoren, Jan van Rijn
 
 ### Integration in SciKit-Learn
 * Description: Connect OpenML closely to scikit-learn, so that new powerful functions can be offered to do large-scale machine learning experiments. For instance, scikit-learn algorithms could automatically be run on 1000s of OpenML datasets and the results could be immediately uploaded and organized online, where they can be compared to the state of the art, including algorithms from other platforms such as R, WEKA, MOA,... For inspiration of what is possible, here is a talk about how OpenML is integrated in mlr: https://www.youtube.com/watch?v=rzjkT1uLNi4
